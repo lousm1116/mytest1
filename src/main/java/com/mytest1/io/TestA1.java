@@ -14,7 +14,7 @@ import java.util.List;
  */
 public class TestA1 {
     public static void main(String[] args) throws IOException {
-        System.out.println("mytest1");
+        System.out.println("mytest2");
         InputStream resourceAsStream = TestA1.class.getClassLoader().getResourceAsStream("1.txt");
         List<String> strings = IOUtils.readLines(resourceAsStream, "UTF-8");
         for (String string : strings) {
